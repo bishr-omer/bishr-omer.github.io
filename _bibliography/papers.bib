@@ -2,17 +2,18 @@
 ---
 @article{adam2026peft,
   abbr        = {SPIC},
-  title       = {Parameter-Efficient Adaptation of a Multi-Stream Vision-Language Framework for Blind Image Quality Assessment},
+  title       = {Parameter-Efficient Adaptation of Vision-Language Backbones for
+                 Blind Image Quality Assessment under Content-Disjoint Evaluation},
   author      = {Adam, Bishr O. and Li, Xu},
   journal     = {Signal Processing: Image Communication},
   publisher   = {Elsevier},
   year        = {2026},
-  note        = {Under review},
+  note        = {Under revision},
   arxiv       = {2606.02002},
-  code        = {https://github.com/bishr-omer/multimodal-biqa},
+  code        = {https://github.com/bishr-omer/lora-biqa},
   selected    = {true},
   bibtex_show = {true},
-  abstract    = {Blind image quality assessment (BIQA) increasingly relies on frozen vision-language model (VLM) embeddings, which are efficient but leave open how much accuracy is sacrificed without backbone adaptation and when such adaptation helps. We develop an efficient BIQA framework that fuses a 138-dimensional NSS descriptor with frozen SigLIP and CLIP-H embeddings through a lightweight regression head, and adapt its SigLIP stream with parameter-efficient Low-Rank Adaptation (LoRA), training only 0.23% of its parameters. Evaluating both frozen and adapted models across six datasets under image-level and reference-level protocols, we show that image-level splitting inflates frozen-feature SROCC by up to 0.44 and masks wide variation in true difficulty that only reference-level evaluation reveals. Adaptation recovers performance in proportion to this difficulty, with the largest gains where frozen features generalize poorly (up to +0.328 SROCC on TID2013).}
+  abstract    = {Blind image quality assessment (BIQA) predicts perceived quality without a pristine reference. Methods built on vision-language models (VLMs) lead published benchmarks, but those benchmarks are usually reported on synthetic-distortion databases under image-level splitting, which assigns individual distorted images to partitions, placing distorted versions of one reference in both training and test sets. The alternative, reference-level splitting, keeps every distorted version of a reference in one partition, so that no scene content is shared; we call this content-disjoint evaluation. Seven trained methods and three training-free metrics are evaluated on six databases under both protocols on identical folds, every comparison tested with a corrected resampled t-test and Holm correction. The protocol changes the ranking: the method ranking first on three of the four synthetic databases under image-level splitting ranks first on none under reference-level splitting of the same data. Image-level scores exceed reference-level scores by 0.040 to 0.244 SROCC, whereas the training-free metrics, never fitted to a fold, show no protocol gap at all, isolating shared reference content as the cause rather than harder test sets. Under reference-level evaluation, adapting a frozen SigLIP backbone with Low-Rank Adaptation (LoRA), training 0.23% of its parameters, ranks first on all six databases and raises KonIQ-10k SROCC from 0.883 to 0.950. Full fine-tuning fits in 8.06 GB on one consumer GPU and does not improve on it, and the pattern reproduces with SigLIP2.}
 }
 @article{adam2026sensors,
   abbr        = {Sensors},

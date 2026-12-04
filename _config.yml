@@ -9,9 +9,9 @@ last_name: Adam
 contact_note: >
 
 description: >
-  MSc researcher in Computer Vision and Image Quality Assessment.
-  Research focus on Vision-Language Models, multimodal fusion, and 3D Gaussian Splatting.
-keywords: blind IQA, vision-language models, multimodal AI, 3D Gaussian Splatting
+  PhD student at USTC working on vision-language models, parameter-efficient
+  adaptation, and blind image quality assessment.
+keywords: blind image quality assessment, vision-language models, LoRA, parameter-efficient fine-tuning, evaluation protocols
 lang: en
 icon: 🔬
 
@@ -227,7 +227,6 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
   - readme_preview/

@@ -1,18 +1,29 @@
 cv:
   name: Bishr Omer Abdelrahman Adam
-  label: MSc Researcher in Computer Vision & Image Quality Assessment
-  location: Xi'an, China
+  label: PhD Student in Vision-Language Models & Image Quality Assessment
+  location: Hefei, China
   image: ""
-  summary: MSc researcher at Northwestern Polytechnical University specializing in blind image quality assessment, vision-language models, and multimodal fusion frameworks.
+  summary: PhD student at the University of Science and Technology of China working on vision-language models, parameter-efficient adaptation, and the evaluation protocols used to benchmark blind image quality assessment.
   email: ict.bishr@gmail.com
   social_networks:
     - network: GitHub
       username: bishr-omer
     - network: LinkedIn
-      username: # your LinkedIn username
+      username: bishr-omer-818b89190
 
   sections:
     Education:
+      - institution: University of Science and Technology of China
+        location: Hefei, China
+        url: https://en.ustc.edu.cn/
+        area: Control Science and Engineering
+        studyType: PhD
+        start_date: 2026-08
+        end_date: present
+        highlights:
+          - "Supervisor: Professor Feng Zhao, BIVLab, School of Information Science and Technology"
+          - "CAS-ANSO Full Scholarship"
+
       - institution: Northwestern Polytechnical University
         location: Xi'an, China
         url: https://en.nwpu.edu.cn/
@@ -42,7 +53,7 @@ cv:
         start_date: 2023-09
         end_date: 2026-06
         highlights:
-          - Designed a three-stream distortion-aware BIQA framework fusing 138-dimensional NSS features with SigLIP and CLIP-H via a multiplicative gating network.
+          - Showed that reference-level splitting changes which BIQA method ranks first, not only by how much, and isolated the cause with a training-free control.
           - Developed MVG-SDI and MVG-Spa, two independent NR quality metrics for pansharpened satellite imagery.
           - Built MVG-VQA, a no-reference VQA system fusing spatial MVG features with temporal features using XGBoost regression.
 
@@ -72,14 +83,14 @@ cv:
           - Designed and delivered English language curriculum for 30+ students.
 
     Publications:
-      - title: "Distortion-Aware Fusion of Statistical and Vision-Language Features for Blind Image Quality Assessment"
+      - title: "Parameter-Efficient Adaptation of Vision-Language Backbones for Blind Image Quality Assessment under Content-Disjoint Evaluation"
         authors:
           - Bishr O.A. Adam
           - Xu Li
-        publisher: Pattern Recognition, Elsevier
+        publisher: "Signal Processing: Image Communication, Elsevier"
         releaseDate: 2026
         url: https://arxiv.org/abs/2606.02002
-        summary: Under review. Proposes a three-stream BIQA framework fusing NSS features with SigLIP and CLIP-H via a multiplicative distortion-aware gating network.
+        summary: Under revision. Shows that the splitting protocol reorders BIQA methods rather than only deflating them, and that adapting 0.23% of a frozen SigLIP backbone ranks first on all six databases.
 
       - title: "A No-Reference Multivariate Gaussian-Based Spectral Distortion Index for Pansharpened Images"
         authors:

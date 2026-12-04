@@ -4,7 +4,7 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
-  - bishr-omer/multimodal-biqa
+  - bishr-omer/lora-biqa
   - bishr-omer/MCSF-3DGS
   - Bishr-Omer/mvg-spectral-distortion-index
   - Bishr-Omer/mvg-spatial-distortion-index
